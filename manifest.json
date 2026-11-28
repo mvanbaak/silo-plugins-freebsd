@@ -3,7 +3,7 @@
     {
       "manifest": {
         "plugin_id": "community.kometa-sync",
-        "version": "0.5.0",
+        "version": "0.5.1",
         "checksum": "__CHECKSUM__",
         "silo_api_version": "v1",
         "supported_platforms": [
@@ -192,12 +192,12 @@
       "repo_url": "https://github.com/BEisem/silo-plex-artwork-sync",
       "binaries": {
         "freebsd/amd64": {
-          "url": "https://github.com/mvanbaak/silo-plugins-freebsd/releases/download/catalog-20261119T171853Z/community.kometa-sync-freebsd-amd64",
-          "checksum": "b7d2a1e412729a7b8125959081d2bc336fb14fc2436d96e746a99ff244cee38f"
+          "url": "https://github.com/mvanbaak/silo-plugins-freebsd/releases/download/catalog-20261128T125934Z/community.kometa-sync-freebsd-amd64",
+          "checksum": "86395ee02f0bc40745930d7e13511aa9de3a3458ab8d033b7f1b6d442f7a2be8"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/mvanbaak/silo-plugins-freebsd/releases/download/catalog-20261119T171853Z/community.kometa-sync-freebsd-arm64",
-          "checksum": "cf3e133efc6befa331db60a1803c67106f91a9c3d44be8ccda807cb1bd92a41e"
+          "url": "https://github.com/mvanbaak/silo-plugins-freebsd/releases/download/catalog-20261128T125934Z/community.kometa-sync-freebsd-arm64",
+          "checksum": "b7af569f7005bab43ba9b00b7b73b36b523f9ce370fbba482983f828cf9610bf"
         }
       }
     }
